@@ -1,7 +1,7 @@
 = GMT TTS Mods HQ =
 
 == All GMT Mods available in the TableTop Simulator Steam Workshop ==
-{| class="wikitable Sortable"
+{| class="wikitable sortable"
 |'''BGG Rank'''
 |'''Game Name'''
 |'''Mod Name'''
